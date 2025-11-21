@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+*,body{
+    font-family: IBM Plex Serif, Roboto, sans-serif !important  ;
+}
+body{
+    padding: 10px;
+    background-image: url('./img/backgraond.jpg');
+   
+}
+
+button{
+    background-color: #46daea !important;
+    padding: 15px;
+    color: black;
+    font-weight: bold;
+    transition: ease-in-out 0.3s !important;
+}
+
+button:hover{
+    background-color: #00c4c4 !important;
+    color: white !important;
+    transform: scale(1.05);
+}
